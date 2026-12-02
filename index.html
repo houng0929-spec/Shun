@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>橡園咖啡 · 11月豆單</title>
+<title>橡園咖啡 · 12月豆單</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+TC:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -301,7 +301,7 @@
 <!-- ABOUT / INTRO -->
 <section class="about">
   <div class="about-eyebrow">ABOUT · 橡園咖啡</div>
-  <h2>Enjoy your coffee with us —<br>十一月豆單，20支單品現烘</h2>
+  <h2>Enjoy your coffee with us —<br>十二月豆單，19支單品現烘</h2>
   <p>從產地到烘豆機，我們每個月更新豆單，讓你喝到當季最好的生豆狀態。半磅小份量剛好，喝完剛好再回來換下一支。</p>
   <div class="about-highlights">
     <div class="item"><div class="num">20</div><div class="label">支單品豆<br>本月豆單</div></div>
@@ -321,6 +321,7 @@
   <div class="tab-sub">依烘焙深度分類，數量現場調整</div>
   <div class="tabs" id="tabs">
     <button class="tab active" data-cat="light">淺焙 · 明亮花果</button>
+    <button class="tab" data-cat="midlight">中淺焙 · 清爽溫和</button>
     <button class="tab" data-cat="medium">中焙 · 平衡日常</button>
     <button class="tab" data-cat="dark">中深焙 · 濃厚醇感</button>
   </div>
@@ -331,7 +332,7 @@
 
 <footer>
   <div class="brand">橡園咖啡</div>
-  自家烘豆 · 11月豆單 · 台灣 7-11 超商取貨<br>
+  自家烘豆 · 12月豆單 · 台灣 7-11 超商取貨<br>
   訂單將透過 LINE 確認庫存與出貨時間
 </footer>
 
@@ -377,28 +378,27 @@
 // ---- 設定：改成你自己的 LINE 官方帳號 ID ----
 const LINE_ID = "@lxw5202s";
 
-// ---- 商品資料：橡園咖啡 11月豆單 ----
+// ---- 商品資料：橡園咖啡 12月豆單 ----
 const PRODUCTS = [
   { id:'1',  cat:'dark',   name:'黃金曼特寧', meta:'印尼', roast:'中深焙', price:330, tags:['印尼'] },
   { id:'2',  cat:'medium', name:'花神', meta:'瓜地馬拉', roast:'中焙', price:350, tags:['瓜地馬拉'] },
-  { id:'3',  cat:'light',  name:'愛情靈藥 紅波旁蜜處理', meta:'哥倫比亞', roastOptions:['中淺焙','淺焙'], price:450, tags:['哥倫比亞','蜜處理'] },
-  { id:'4',  cat:'light',  name:'耶加雪菲', meta:'衣索比亞', roastOptions:['中淺焙','淺焙'], price:330, tags:['衣索比亞'] },
-  { id:'5',  cat:'medium', name:'微微特南果 波爾莎', meta:'瓜地馬拉', roastOptions:['中焙','淺焙'], price:450, tags:['瓜地馬拉'] },
-  { id:'6',  cat:'medium', name:'奈利 圓豆', meta:'肯亞', roast:'中焙', price:400, tags:['肯亞','圓豆'] },
-  { id:'7',  cat:'light',  name:'紫醉金迷 葡萄蜜處理', meta:'哥倫比亞', roast:'淺焙', price:700, tags:['哥倫比亞','蜜處理'] },
-  { id:'8',  cat:'medium', name:'頂級黃金曼特寧', meta:'印尼', roast:'中焙', price:430, tags:['印尼'] },
-  { id:'9',  cat:'medium', name:'帕卡馬拉 象豆', meta:'尼加拉瓜', roast:'中焙', price:500, tags:['尼加拉瓜','象豆'] },
-  { id:'10', cat:'medium', name:'加古悠處理廠', meta:'肯亞', roastOptions:['中焙','淺焙'], price:500, tags:['肯亞'] },
-  { id:'11', cat:'light',  name:'古吉 吉寶多果 日曬', meta:'衣索比亞', roast:'淺焙', price:450, tags:['衣索比亞','日曬'] },
-  { id:'12', cat:'dark',   name:'義式綜合', meta:'綜合豆', roast:'中深焙', price:280, tags:['綜合豆'] },
-  { id:'13', cat:'light',  name:'耶加雪菲 沃卡合作社', meta:'衣索比亞', roastOptions:['中淺焙','淺焙'], price:450, tags:['衣索比亞'] },
-  { id:'14', cat:'medium', name:'布蘭卡里瓦斯 人處理廠', meta:'哥斯大黎加', roast:'中焙', price:400, tags:['哥斯大黎加'] },
-  { id:'15', cat:'medium', name:'加拉巴哥海龜', meta:'厄瓜多', roast:'中焙', price:800, tags:['厄瓜多'] },
-  { id:'16', cat:'light',  name:'藍山 NO.1', meta:'牙買加', roastOptions:['中淺焙','淺焙'], price:2000, tags:['牙買加'] },
-  { id:'17', cat:'medium', name:'泰武', meta:'台灣屏東', roastOptions:['中焙','淺焙'], price:1000, tags:['台灣屏東'] },
-  { id:'18', cat:'medium', name:'阿里山', meta:'台灣', roast:'中焙', price:600, tags:['台灣'] },
-  { id:'19', cat:'medium', name:'粉紅波旁 水洗', meta:'哥倫比亞', roastOptions:['中焙','淺焙'], price:600, tags:['哥倫比亞','水洗'] },
-  { id:'20', cat:'medium', name:'帕卡馬拉 圓豆', meta:'尼加拉瓜', roast:'中焙', price:600, tags:['尼加拉瓜','圓豆'] },
+  { id:'3',  cat:'light',  name:'耶加雪菲', meta:'衣索比亞', roastOptions:['中淺焙','淺焙'], price:330, tags:['衣索比亞'] },
+  { id:'4', cat:'medium', name:'小飛象', meta:'哥倫比亞', roast:'中焙', price:400, tags:['哥倫比亞'] },
+  { id:'5',  cat:'medium', name:'奈利 圓豆', meta:'肯亞', roast:'中焙', price:400, tags:['肯亞','圓豆'] },
+  { id:'6', cat:'light', name:'莫札特', meta:'哥斯大黎加', roast:'淺焙', price:600, tags:['哥斯大黎加'] },
+  { id:'7',  cat:'medium', name:'頂級黃金曼特寧', meta:'印尼', roast:'中焙', price:430, tags:['印尼'] },
+  { id:'8',  cat:'medium', name:'帕卡馬拉 象豆', meta:'尼加拉瓜', roast:'中焙', price:500, tags:['尼加拉瓜','象豆'] },
+  { id:'9', cat:'medium', name:'加查薩處理廠', meta:'肯亞', roastOptions:['中焙','淺焙'], price:500, tags:['肯亞'] },
+  { id:'10', cat:'light', name:'古吉 所羅門 日曬', meta:'衣索比亞', roast:'淺焙', price:450, tags:['衣索比亞','日曬'] },
+  { id:'11', cat:'dark',   name:'義式綜合', meta:'綜合豆', roast:'中深焙', price:280, tags:['綜合豆'] },
+  { id:'12', cat:'light', name:'香妃 水洗', meta:'衣索比亞', roastOptions:['中淺焙','淺焙'], price:450, tags:['衣索比亞','水洗'] },
+  { id:'13', cat:'medium', name:'布蘭卡里瓦斯人處理廠', meta:'哥斯大黎加', roast:'中焙', price:400, tags:['哥斯大黎加'] },
+  { id:'14', cat:'medium', name:'加拉巴哥海龜', meta:'厄瓜多', roast:'中焙', price:800, tags:['厄瓜多'] },
+  { id:'15', cat:'light',  name:'藍山 NO.1', meta:'牙買加', roastOptions:['中淺焙','淺焙'], price:2000, tags:['牙買加'] },
+  { id:'16', cat:'medium', name:'泰武', meta:'台灣屏東', roastOptions:['中焙','淺焙'], price:1000, tags:['台灣屏東'] },
+  { id:'17', cat:'medium', name:'阿里山', meta:'台灣', roast:'中焙', price:600, tags:['台灣'] },
+  { id:'18', cat:'light', name:'巴哈', meta:'哥斯大黎加', roast:'淺焙', price:600, tags:['哥斯大黎加'] },
+  { id:'19', cat:'medium', name:'帕卡馬拉 圓豆', meta:'尼加拉瓜', roast:'中焙', price:600, tags:['尼加拉瓜','圓豆'] },
 ];
 
 // 記錄每支「可選烘焙深度」豆子目前選到哪個深度，預設選第一個
@@ -406,13 +406,27 @@ const roastSelection = {};
 PRODUCTS.forEach(p => { if(p.roastOptions) roastSelection[p.id] = p.roastOptions[0]; });
 function getRoastLabel(p){ return p.roastOptions ? roastSelection[p.id] : p.roast; }
 
+// 每支豆子會出現在它所有焙度對應的分頁（例如淺焙/中焙兩種都有，就兩個分頁都找得到）
+const ROAST_TAB = { '淺焙':'light', '中淺焙':'midlight', '中焙':'medium', '中深焙':'dark' };
+const roastTouched = {}; // 客人自己選過焙度、或已加入訂單的豆子，就不再自動切換
+function getRoasts(p){ return p.roastOptions || [p.roast]; }
+function inTab(p, tab){
+  if(!p.roast && !p.roastOptions) return p.cat === tab; // 缺貨且沒標焙度的，依 cat 放
+  return getRoasts(p).some(r => ROAST_TAB[r] === tab);
+}
+
 let activeCat = 'light';
 const cart = {}; // id -> qty
 
 function renderProducts(){
   const wrap = document.getElementById('products');
   wrap.innerHTML = '';
-  PRODUCTS.filter(p => p.cat === activeCat).forEach(p => {
+  PRODUCTS.filter(p => inTab(p, activeCat)).forEach(p => {
+    // 從哪個分頁點進來，就預設選那個焙度
+    if(p.roastOptions && !roastTouched[p.id]){
+      const m = p.roastOptions.find(r => ROAST_TAB[r] === activeCat);
+      if(m) roastSelection[p.id] = m;
+    }
     const qty = cart[p.id] || 0;
     const el = document.createElement('div');
     el.className = 'card' + (p.soldout ? ' soldout' : '');
@@ -435,7 +449,7 @@ function renderProducts(){
         : `<div class="roast-row"><span class="roast-label-static">${p.roast}</span></div>`
       ) : ''}
       <div class="card-bottom">
-        <div class="freshness">11月豆單</div>
+        <div class="freshness">12月豆單</div>
         <div class="qty">
           <button data-act="minus" data-id="${p.id}" ${p.soldout?'disabled':''}>−</button>
           <div class="val" id="val-${p.id}">${qty}</div>
@@ -523,6 +537,7 @@ document.getElementById('products').addEventListener('click', e => {
   const group = pill.closest('.roast-toggle');
   const id = group.dataset.id;
   roastSelection[id] = pill.dataset.roast;
+  roastTouched[id] = true;
   group.querySelectorAll('.roast-pill').forEach(b => b.classList.toggle('active', b === pill));
 });
 
@@ -531,6 +546,7 @@ document.getElementById('products').addEventListener('click', e => {
   const btn = e.target.closest('button[data-act]');
   if(!btn || btn.disabled) return;
   const delta = btn.dataset.act === 'plus' ? 1 : -1;
+  roastTouched[btn.dataset.id] = true;
   changeQty(btn.dataset.id, delta);
 });
 
