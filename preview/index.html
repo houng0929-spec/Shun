@@ -763,22 +763,10 @@
                 </div>
               </div>
 
-              <div class="flex items-start justify-between gap-2 mt-3">
-                <h3 class="font-serif-brand text-xl font-semibold text-[#3b2a1e]">${b.name}</h3>
-                <button onclick="toggleTastingNote('${b.id}')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-medium transition border ${openNoteByBean[b.id] ? 'bg-[#3b2a1e] text-[#fbf8f2] border-[#3b2a1e]' : 'bg-[#efe7da] hover:bg-[#3b2a1e] text-[#3b2a1e] hover:text-[#fbf8f2] border-[#3b2a1e]/15'}">
-                  <span>品飲筆記</span>
-                  <span>${openNoteByBean[b.id] ? '▴' : '▾'}</span>
-                </button>
-              </div>
+              <h3 class="font-serif-brand text-xl font-semibold text-[#3b2a1e] mt-3">${b.name}</h3>
               <p class="text-xs text-[#6e5949] mt-1 leading-relaxed">${b.notes}</p>
 
-              ${openNoteByBean[b.id] ? renderTastingNoteBox(b, curRoast) : ''}
-
-              <div class="grid grid-cols-3 gap-2 mt-3.5 py-2.5 border-y border-[#3b2a1e]/10 text-[11px] text-[#6e5949]">
-                <div class="flex items-center justify-between"><span>酸質</span>${renderDots(b.acidity)}</div>
-                <div class="flex items-center justify-between"><span>醇厚</span>${renderDots(b.body)}</div>
-                <div class="flex items-center justify-between"><span>甜感</span>${renderDots(b.sweet)}</div>
-              </div>
+              ${renderTastingNoteBox(b, curRoast)}
             </div>
 
             <div class="mt-4 space-y-3">
@@ -1120,11 +1108,10 @@
         : '建議手沖 88–90°C · 1:15';
 
       return `
-        <div class="mt-3 rounded-xl bg-[#efe7da]/65 border-l-3 border-[#c4622d] p-3 text-xs space-y-1.5 leading-relaxed">
-          <div class="font-semibold text-[#3b2a1e]">☕ 橡編品飲筆記</div>
-          <p class="text-[#3b2a1e]/90">${story}</p>
-          <p class="text-[#6e5949] text-[11px]">▸ 目前選【<strong class="text-[#3b2a1e]">${roast}</strong>】：${roastNote}</p>
-          <div class="font-mono-brand text-[10px] text-[#c4622d] pt-0.5">${brewTip}</div>
+        <div class="mt-3.5 rounded-xl bg-[#efe7da]/55 border-l-2 border-[#c4622d] px-3.5 py-2.5 text-xs space-y-1 leading-relaxed">
+          <div class="font-medium text-[#3b2a1e] text-[11px] tracking-wide">☕ 橡編品飲筆記</div>
+          <p class="text-[#3b2a1e]/85">${story}</p>
+          ${bean.roasts.length > 1 ? `<p class="text-[#6e5949] text-[11px] pt-0.5">▸ <strong class="text-[#3b2a1e]">${roast}</strong>：${roastNote}</p>` : ''}
         </div>
       `;
     }
