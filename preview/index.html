@@ -194,7 +194,7 @@
                   <span class="font-medium text-sm text-[#fbf8f2]">古吉 所羅門 日曬</span>
                   <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#a3813f]/30 text-[#f1d697]">淺焙</span>
                 </div>
-                <div class="text-xs text-[#f4eee1]/65 mt-0.5">衣索比亞 · 藍莓果醬、花香尾韻</div>
+                <div class="text-xs text-[#f4eee1]/65 mt-0.5">衣索比亞 · 熱帶水果、藍莓黑醋栗、微微果酸</div>
               </div>
               <div class="flex items-center gap-2.5 shrink-0">
                 <span class="font-mono-brand text-sm text-[#e08c5b]">$450</span>
@@ -208,7 +208,7 @@
                   <span class="font-medium text-sm text-[#fbf8f2]">花神</span>
                   <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#a3813f]/30 text-[#f1d697]">中焙</span>
                 </div>
-                <div class="text-xs text-[#f4eee1]/65 mt-0.5">瓜地馬拉 · 奶油可可、溫潤核果</div>
+                <div class="text-xs text-[#f4eee1]/65 mt-0.5">瓜地馬拉 · 烤榛果、厚實穩重</div>
               </div>
               <div class="flex items-center gap-2.5 shrink-0">
                 <span class="font-mono-brand text-sm text-[#e08c5b]">$350</span>
@@ -222,7 +222,7 @@
                   <span class="font-medium text-sm text-[#fbf8f2]">藍山 NO.1</span>
                   <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#c4622d]/35 text-[#f0a57a]">雙焙珍稀</span>
                 </div>
-                <div class="text-xs text-[#f4eee1]/65 mt-0.5">牙買加 · 絲滑堅果、極致平衡回甘</div>
+                <div class="text-xs text-[#f4eee1]/65 mt-0.5">牙買加 · 平順均衡、乾淨、餘韻綿長</div>
               </div>
               <div class="flex items-center gap-2.5 shrink-0">
                 <span class="font-mono-brand text-sm text-[#e08c5b]">$2000</span>
@@ -607,29 +607,29 @@
 
   <script>
     const BEANS = [
-      { id: 'yirgacheffe', name: '耶加雪菲', origin: '衣索比亞', tags: ['經典'], price: 330, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '白花、檸檬柑橘、清爽紅茶尾韻', acidity: 4, body: 2, sweet: 4, taste: 'bright' },
+      { id: 'yirgacheffe', name: '耶加雪菲', origin: '衣索比亞', tags: ['經典', '適合入門'], price: 330, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '溫和花香、烤地瓜香氣', acidity: 3, body: 2, sweet: 4, taste: 'bright' },
       { id: 'mozart', name: '莫札特', origin: '哥斯大黎加', tags: ['音樂家系列'], price: 600, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '玫瑰花香、草莓果醬、葡萄乾甜感', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
       { id: 'gachatha', name: '加查薩處理廠', origin: '肯亞', tags: ['雙焙可選'], price: 500, roasts: ['淺焙', '中焙'], defaultRoast: '淺焙', notes: '黑醋栗、烏梅酸甜、飽滿多汁', acidity: 5, body: 3, sweet: 4, taste: 'bright' },
-      { id: 'guji-solomon', name: '古吉 所羅門 日曬', origin: '衣索比亞', tags: ['日曬'], price: 450, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '藍莓果醬、熱帶水果、花蜜甜感', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
+      { id: 'guji-solomon', name: '古吉 所羅門 日曬', origin: '衣索比亞', tags: ['日曬'], price: 450, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '豐富熱帶水果、藍莓、黑醋栗、黑莓、微微果酸', acidity: 3, body: 3, sweet: 4, taste: 'bright' },
       { id: 'xiangfei', name: '香妃 水洗', origin: '衣索比亞', tags: ['水洗', '雙焙可選'], price: 450, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '水蜜桃、佛手柑、乾淨細緻花香', acidity: 4, body: 2, sweet: 4, taste: 'bright' },
-      { id: 'blue-mountain', name: '藍山 NO.1', origin: '牙買加', tags: ['珍稀', '雙焙可選'], price: 2000, roasts: ['淺焙', '中淺焙'], defaultRoast: '中淺焙', notes: '極致平衡、絲滑堅果、淡雅花香與回甘', acidity: 3, body: 4, sweet: 5, taste: 'balanced' },
+      { id: 'blue-mountain', name: '藍山 NO.1', origin: '牙買加', tags: ['珍稀', '雙焙可選'], price: 2000, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '平順均衡、乾淨、餘韻綿長', acidity: 2, body: 3, sweet: 4, taste: 'balanced' },
       { id: 'taiwu', name: '泰武', origin: '台灣屏東', tags: ['台灣精品', '雙焙可選'], price: 1000, roasts: ['淺焙', '中焙'], defaultRoast: '中焙', notes: '烏龍茶韻、龍眼花蜜、溫潤甘甜', acidity: 3, body: 3, sweet: 5, taste: 'balanced' },
       { id: 'bach', name: '巴哈', origin: '哥斯大黎加', tags: ['音樂家系列'], price: 600, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '葡萄乾、太妃糖、濃郁莓果酒香', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
-      { id: 'tarrazu-honey', name: '塔拉珠 艾瑞斯 蜜神 紅蜜處理', origin: '哥斯大黎加', tags: ['紅蜜處理', '雙焙可選'], price: 450, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '熟杏桃、紅糖蜜香、柔順果酸', acidity: 3, body: 3, sweet: 5, taste: 'bright' },
+      { id: 'tarrazu-honey', name: '塔拉珠 艾瑞斯 蜜神 紅蜜處理', origin: '哥斯大黎加', tags: ['紅蜜處理', '雙焙可選'], price: 450, roasts: ['淺焙', '中淺焙'], defaultRoast: '中淺焙', notes: '堅果、紅糖、無酸、尾韻微甜', acidity: 1, body: 3, sweet: 4, taste: 'balanced' },
       { id: 'purple-haze', name: '紫醉金迷 葡萄蜜處理', origin: '哥倫比亞', tags: ['蜜處理'], price: 700, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '巨峰葡萄、紫色莓果、奔放果香', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
       { id: 'isabel-geisha', name: '伊莎貝爾 藝妓 水洗', origin: '波利維亞', tags: ['藝妓', '水洗', '珍稀'], price: 1900, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '白桃、茉莉花茶、如絲綢般的優雅層次', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
 
-      { id: 'la-flor', name: '花神', origin: '瓜地馬拉', tags: ['人氣日常'], price: 350, roasts: ['中焙'], defaultRoast: '中焙', notes: '奶油可可、烤堅果、淡雅煙燻花香', acidity: 2, body: 4, sweet: 4, taste: 'balanced' },
-      { id: 'dumbo', name: '小飛象', origin: '哥倫比亞', tags: ['日常首選'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '焦糖、牛奶巧克力、圓潤厚實', acidity: 2, body: 4, sweet: 4, taste: 'balanced' },
-      { id: 'nyeri-pb', name: '奈利 圓豆', origin: '肯亞', tags: ['圓豆'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '熟成莓果、焦糖甜感、飽滿回甘', acidity: 3, body: 4, sweet: 4, taste: 'balanced' },
-      { id: 'top-gold-mandheling', name: '頂級黃金曼特寧', origin: '印尼', tags: ['經典厚實'], price: 430, roasts: ['中焙'], defaultRoast: '中焙', notes: '雪松木質、黑巧克力、甘草甜韻', acidity: 1, body: 5, sweet: 4, taste: 'rich' },
-      { id: 'pacamara-giant', name: '帕卡馬拉 象豆', origin: '尼加拉瓜', tags: ['象豆'], price: 500, roasts: ['中焙'], defaultRoast: '中焙', notes: '奶油核桃、柑橘甜香、獨特草本層次', acidity: 3, body: 4, sweet: 4, taste: 'balanced' },
+      { id: 'la-flor', name: '花神', origin: '瓜地馬拉', tags: ['人氣日常'], price: 350, roasts: ['中焙'], defaultRoast: '中焙', notes: '烤榛果、厚實口感', acidity: 2, body: 4, sweet: 3, taste: 'balanced' },
+      { id: 'dumbo', name: '小飛象', origin: '哥倫比亞', tags: ['日常首選'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '可可、焦糖、堅果奶油', acidity: 2, body: 4, sweet: 4, taste: 'balanced' },
+      { id: 'nyeri-pb', name: '奈利 圓豆', origin: '肯亞', tags: ['圓豆'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '濃郁巧克力、圓潤滑順', acidity: 2, body: 5, sweet: 3, taste: 'rich' },
+      { id: 'top-gold-mandheling', name: '頂級黃金曼特寧', origin: '印尼', tags: ['經典厚實'], price: 430, roasts: ['中焙'], defaultRoast: '中焙', notes: '藥草香氣、極致醇厚、綿長餘韻', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
+      { id: 'pacamara-giant', name: '帕卡馬拉 象豆', origin: '尼加拉瓜', tags: ['象豆'], price: 500, roasts: ['中焙'], defaultRoast: '中焙', notes: '溫和堅果、乾淨均衡、餘韻持久', acidity: 2, body: 4, sweet: 2, taste: 'balanced' },
       { id: 'brunca', name: '布蘭卡里瓦斯人處理廠', origin: '哥斯大黎加', tags: ['處理廠微批次'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '烤榛果、紅糖、乾淨溫和平衡', acidity: 2, body: 3, sweet: 4, taste: 'balanced' },
       { id: 'galapagos', name: '加拉巴哥海龜', origin: '厄瓜多', tags: ['海島珍稀'], price: 800, roasts: ['中焙'], defaultRoast: '中焙', notes: '奶油太妃、熱帶果乾、滑順低酸', acidity: 2, body: 4, sweet: 5, taste: 'balanced' },
       { id: 'alishan', name: '阿里山', origin: '台灣', tags: ['台灣精品'], price: 600, roasts: ['中焙'], defaultRoast: '中焙', notes: '高山茶感、蔗糖甘甜、清雅花香', acidity: 3, body: 3, sweet: 5, taste: 'balanced' },
       { id: 'pacamara-pb', name: '帕卡馬拉 圓豆', origin: '尼加拉瓜', tags: ['圓豆'], price: 600, roasts: ['中焙'], defaultRoast: '中焙', notes: '濃縮果甜、烤杏仁、飽滿圓潤口感', acidity: 3, body: 4, sweet: 5, taste: 'balanced' },
 
-      { id: 'gold-mandheling', name: '黃金曼特寧', origin: '印尼', tags: ['醇厚低酸'], price: 330, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '黑巧克力、焦糖苦甜、濃郁草本尾韻', acidity: 1, body: 5, sweet: 3, taste: 'rich' },
+      { id: 'gold-mandheling', name: '黃金曼特寧', origin: '印尼', tags: ['基本款', '醇厚低酸'], price: 330, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '藥草香氣（香料與草本調）、濃郁溫潤厚實', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
       { id: 'espresso-blend', name: '義式綜合', origin: '綜合豆', tags: ['拿鐵首選'], price: 280, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '烤榛果、黑可可、加牛奶更顯焦糖甜香', acidity: 1, body: 5, sweet: 4, taste: 'rich' }
     ];
 
@@ -1058,32 +1058,54 @@
     const openNoteByBean = {};
 
     const TASTING_NOTES = {
+      yirgacheffe: {
+        story: '溫和好親近的入門首選！帶著柔和的花香與討喜的烤地瓜香氣，喝起來順口不刺激，非常適合第一次接觸單品咖啡的朋友。',
+        roastNotes: {
+          '淺焙': '花香更清晰輕盈，展現清爽的產區特色。',
+          '中淺焙': '烤地瓜的溫潤香氣更明顯，口感更柔和。'
+        }
+      },
+      'guji-solomon': {
+        story: '豐富奔放的熱帶水果與藍莓香氣！帶著紅酒般的深色莓果、黑醋栗與黑莓調性，搭配恰到好處的微微果酸。'
+      },
+      'blue-mountain': {
+        story: '極致平順均衡的經典代表！杯感非常乾淨、沒有突兀的稜角，喝完後綿長的餘韻令人難忘。',
+        roastNotes: {
+          '淺焙': '平順均衡、杯感格外乾淨，餘韻綿長。',
+          '中淺焙': '溫潤圓滑的平衡感，層次更為厚實。'
+        }
+      },
+      'tarrazu-honey': {
+        story: '乾淨度很好的蜜處理豆款！入口帶著溫潤的堅果與紅糖香氣，喝起來沒有酸感，尾韻留有一抹舒服的微甜。',
+        roastNotes: {
+          '中淺焙': '堅果與紅糖香氣鮮明、無酸感，尾韻微甜。',
+          '淺焙': '紅糖香氣中多一絲輕盈果韻。'
+        }
+      },
+      'la-flor': {
+        story: '經典耐喝的瓜地馬拉中焙，以迷人的烤榛果香氣為主調，入口厚實穩重。'
+      },
+      dumbo: {
+        story: '溫潤討喜的可可、焦糖與堅果奶油風味！焦糖感比象豆更明顯，跟哥斯大黎加的紅糖調性截然不同，是很耐喝的日常中焙。'
+      },
+      'nyeri-pb': {
+        story: '口感濃郁飽滿，帶有深沉的巧克力調性；比起曼特寧更圓潤、滑順度也更好，適合喜歡厚重濃郁風味的朋友。'
+      },
+      'top-gold-mandheling': {
+        story: '黃金曼特寧的進階版！同樣帶有獨特的藥草香氣，但醇厚度比一般黃金曼特寧更紮實，且尾韻明顯更為綿長。'
+      },
+      'pacamara-giant': {
+        story: '因品種關係豆型十分巨大！風格乾淨均衡、溫和帶堅果香，醇厚度比小飛象更厚實一些，最迷人的是乾淨且持久的餘韻（不偏甜）。'
+      },
+      'gold-mandheling': {
+        story: '基本款經典厚實！帶有介於香料與中藥之間的藥草香氣，入口濃郁溫潤，放涼後也不帶甜感；平時較少喝黑咖啡的朋友可能會覺得偏苦。'
+      },
       taiwu: {
         story: '北大武山腳下的驕傲！像喝高山茶一樣的甘甜尾韻，沒有雜澀感，送禮自用都非常有故事。',
         roastNotes: {
           '中焙': '龍眼蜜與焙火烏龍茶韻厚實回甘。',
           '淺焙': '清雅高山花香浮現，柑橘與白桃果甜更明亮。'
         }
-      },
-      yirgacheffe: {
-        story: '精品咖啡的經典入門款！乾淨清透的白色花香與鮮明柑橘調，冰沖熱沖都像一杯細緻的花果茶。',
-        roastNotes: {
-          '淺焙': '明亮檸檬與茉莉白花香氣最為奔放。',
-          '中淺焙': '果酸更圓潤柔和，蜂蜜紅茶甜感更突出。'
-        }
-      },
-      'guji-solomon': {
-        story: '一打開就是滿滿的熟果藍莓香！入口明亮多汁，溫度稍微降下來後，果醬般的甜感與可可尾韻會越來越明顯。'
-      },
-      'blue-mountain': {
-        story: '殿堂級的溫潤平衡感，酸、甜、苦、香恰到好處地融為一體，入口如絲綢般順滑，是行家必收的經典風味。',
-        roastNotes: {
-          '中淺焙': '堅果奶油與清雅花香並存，餘韻綿長。',
-          '淺焙': '展現少見的細緻果香與輕盈茶感。'
-        }
-      },
-      'la-flor': {
-        story: '最耐喝的日常好夥伴！直火烘焙帶出迷人的焦糖堅果與可可香，不酸不苦、順口耐喝，每天早上來一杯剛剛好。'
       },
       'espresso-blend': {
         story: '專為拿鐵與重烘焙愛好者調配！黑巧克力般的飽滿醇厚度，加入鮮奶後立刻化為焦糖堅果奶香，在家也能做出咖啡館級拿鐵。'
