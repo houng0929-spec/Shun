@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>橡園咖啡 · 12月豆單</title>
+<title>橡園咖啡 · 1月豆單</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans+TC:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -301,7 +301,7 @@
 <!-- ABOUT / INTRO -->
 <section class="about">
   <div class="about-eyebrow">ABOUT · 橡園咖啡</div>
-  <h2>Enjoy your coffee with us —<br>十二月豆單，22支單品現烘</h2>
+  <h2>Enjoy your coffee with us —<br>一月豆單，22支單品現烘</h2>
   <p>從產地到烘豆機，我們每個月更新豆單，讓你喝到當季最好的生豆狀態。半磅小份量剛好，喝完剛好再回來換下一支。</p>
   <div class="about-highlights">
     <div class="item"><div class="num">22</div><div class="label">支單品豆<br>本月豆單</div></div>
@@ -332,7 +332,7 @@
 
 <footer>
   <div class="brand">橡園咖啡</div>
-  自家烘豆 · 12月豆單 · 台灣 7-11 超商取貨<br>
+  自家烘豆 · 1月豆單 · 台灣 7-11 超商取貨<br>
   訂單將透過 LINE 確認庫存與出貨時間
 </footer>
 
@@ -378,7 +378,7 @@
 // ---- 設定：改成你自己的 LINE 官方帳號 ID ----
 const LINE_ID = "@lxw5202s";
 
-// ---- 商品資料：橡園咖啡 12月豆單 ----
+// ---- 商品資料：橡園咖啡 1月豆單 ----
 const PRODUCTS = [
   { id:'1',  cat:'dark',   name:'黃金曼特寧', meta:'印尼', roast:'中深焙', price:350, tags:['印尼'] },
   { id:'2',  cat:'medium', name:'花神', meta:'瓜地馬拉', roast:'中焙', price:350, tags:['瓜地馬拉'] },
@@ -452,7 +452,7 @@ function renderProducts(){
         : `<div class="roast-row"><span class="roast-label-static">${p.roast}</span></div>`
       ) : ''}
       <div class="card-bottom">
-        <div class="freshness">12月豆單</div>
+        <div class="freshness">1月豆單</div>
         <div class="qty">
           <button data-act="minus" data-id="${p.id}" ${p.soldout?'disabled':''}>−</button>
           <div class="val" id="val-${p.id}">${qty}</div>

@@ -102,7 +102,7 @@
         <a href="#craft" class="hover:text-[#e08c5b] transition">F.ROYAL 直火工藝</a>
         <a href="#offerings" class="hover:text-[#e08c5b] transition">包裝與掛耳</a>
         <a href="#finder" class="hover:text-[#e08c5b] transition">30秒找豆</a>
-        <a href="#menu" class="hover:text-[#e08c5b] transition">12月豆單</a>
+        <a href="#menu" class="hover:text-[#e08c5b] transition">1月豆單</a>
         <a href="#brew" class="hover:text-[#e08c5b] transition">沖煮指南</a>
         <a href="#faq" class="hover:text-[#e08c5b] transition">訂購須知</a>
       </nav>
@@ -415,7 +415,7 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
         <div>
           <div class="font-mono-brand text-xs tracking-[0.2em] text-[#c4622d]">DECEMBER MENU · 22 OFFERINGS</div>
-          <h2 class="font-serif-brand text-3xl sm:text-4xl font-semibold text-[#3b2a1e] mt-1">十二月現烘豆單</h2>
+          <h2 class="font-serif-brand text-3xl sm:text-4xl font-semibold text-[#3b2a1e] mt-1">一月現烘豆單</h2>
           <p class="text-sm text-[#6e5949] mt-1.5">半磅裝（227g）現烘供應。部分豆款提供雙烘焙度，可直接在卡片上切換指定。</p>
         </div>
 
@@ -607,7 +607,7 @@
 
   <script>
     const BEANS = [
-      { id: 'yirgacheffe', name: '耶加雪菲', origin: '衣索比亞', tags: ['經典', '適合入門'], price: 330, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '溫和花香、烤地瓜香氣', acidity: 3, body: 2, sweet: 4, taste: 'bright' },
+      { id: 'yirgacheffe', name: '耶加雪菲', origin: '衣索比亞', tags: ['經典', '適合入門'], price: 350, roasts: ['淺焙', '中淺焙'], defaultRoast: '淺焙', notes: '溫和花香、烤地瓜香氣', acidity: 3, body: 2, sweet: 4, taste: 'bright' },
       { id: 'mozart', name: '莫札特', origin: '哥斯大黎加', tags: ['音樂家系列'], price: 600, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '玫瑰花香、草莓果醬、葡萄乾甜感', acidity: 4, body: 3, sweet: 5, taste: 'bright' },
       { id: 'gachatha', name: '加查薩處理廠', origin: '肯亞', tags: ['雙焙可選'], price: 500, roasts: ['淺焙', '中焙'], defaultRoast: '淺焙', notes: '黑醋栗、烏梅酸甜、飽滿多汁', acidity: 5, body: 3, sweet: 4, taste: 'bright' },
       { id: 'guji-solomon', name: '古吉 所羅門 日曬', origin: '衣索比亞', tags: ['日曬'], price: 450, roasts: ['淺焙'], defaultRoast: '淺焙', notes: '豐富熱帶水果、藍莓、黑醋栗、黑莓、微微果酸', acidity: 3, body: 3, sweet: 4, taste: 'bright' },
@@ -622,14 +622,14 @@
       { id: 'la-flor', name: '花神', origin: '瓜地馬拉', tags: ['人氣日常'], price: 350, roasts: ['中焙'], defaultRoast: '中焙', notes: '烤榛果、厚實口感', acidity: 2, body: 4, sweet: 3, taste: 'balanced' },
       { id: 'dumbo', name: '小飛象', origin: '哥倫比亞', tags: ['日常首選'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '可可、焦糖、堅果奶油', acidity: 2, body: 4, sweet: 4, taste: 'balanced' },
       { id: 'nyeri-pb', name: '奈利 圓豆', origin: '肯亞', tags: ['圓豆'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '濃郁巧克力、圓潤滑順', acidity: 2, body: 5, sweet: 3, taste: 'rich' },
-      { id: 'top-gold-mandheling', name: '頂級黃金曼特寧', origin: '印尼', tags: ['經典厚實'], price: 430, roasts: ['中焙'], defaultRoast: '中焙', notes: '藥草香氣、極致醇厚、綿長餘韻', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
+      { id: 'top-gold-mandheling', name: '頂級黃金曼特寧', origin: '印尼', tags: ['經典厚實'], price: 450, roasts: ['中焙'], defaultRoast: '中焙', notes: '藥草香氣、極致醇厚、綿長餘韻', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
       { id: 'pacamara-giant', name: '帕卡馬拉 象豆', origin: '尼加拉瓜', tags: ['象豆'], price: 500, roasts: ['中焙'], defaultRoast: '中焙', notes: '溫和堅果、乾淨均衡、餘韻持久', acidity: 2, body: 4, sweet: 2, taste: 'balanced' },
       { id: 'brunca', name: '布蘭卡里瓦斯人處理廠', origin: '哥斯大黎加', tags: ['處理廠微批次'], price: 400, roasts: ['中焙'], defaultRoast: '中焙', notes: '烤榛果、紅糖、乾淨溫和平衡', acidity: 2, body: 3, sweet: 4, taste: 'balanced' },
       { id: 'galapagos', name: '加拉巴哥海龜', origin: '厄瓜多', tags: ['海島珍稀'], price: 800, roasts: ['中焙'], defaultRoast: '中焙', notes: '奶油太妃、熱帶果乾、滑順低酸', acidity: 2, body: 4, sweet: 5, taste: 'balanced' },
       { id: 'alishan', name: '阿里山', origin: '台灣', tags: ['台灣精品'], price: 600, roasts: ['中焙'], defaultRoast: '中焙', notes: '高山茶感、蔗糖甘甜、清雅花香', acidity: 3, body: 3, sweet: 5, taste: 'balanced' },
       { id: 'pacamara-pb', name: '帕卡馬拉 圓豆', origin: '尼加拉瓜', tags: ['圓豆'], price: 600, roasts: ['中焙'], defaultRoast: '中焙', notes: '濃縮果甜、烤杏仁、飽滿圓潤口感', acidity: 3, body: 4, sweet: 5, taste: 'balanced' },
 
-      { id: 'gold-mandheling', name: '黃金曼特寧', origin: '印尼', tags: ['基本款', '醇厚低酸'], price: 330, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '藥草香氣（香料與草本調）、濃郁溫潤厚實', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
+      { id: 'gold-mandheling', name: '黃金曼特寧', origin: '印尼', tags: ['基本款', '醇厚低酸'], price: 350, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '藥草香氣（香料與草本調）、濃郁溫潤厚實', acidity: 1, body: 5, sweet: 2, taste: 'rich' },
       { id: 'espresso-blend', name: '義式綜合', origin: '綜合豆', tags: ['拿鐵首選'], price: 280, roasts: ['中深焙'], defaultRoast: '中深焙', notes: '烤榛果、黑可可、加牛奶更顯焦糖甜香', acidity: 1, body: 5, sweet: 4, taste: 'rich' }
     ];
 
@@ -925,7 +925,7 @@
       const pickup = document.querySelector('input[name="pickup"]:checked')?.value || '7-11 超商取貨';
       const total = entries.reduce((sum, i) => sum + i.bean.price * i.qty, 0);
       const lines = entries.map(i => `• ${i.bean.name}（${i.roast} / ${i.grind}）x ${i.qty} 半磅 = $${i.bean.price * i.qty}`);
-      return `【OAKS COFFEE 橡園咖啡 12月豆單訂購】\n${lines.join('\n')}\n----------\n總計：$${total}\n取貨方式：${pickup}`;
+      return `【OAKS COFFEE 橡園咖啡 1月豆單訂購】\n${lines.join('\n')}\n----------\n總計：$${total}\n取貨方式：${pickup}`;
     }
 
     function copyOrderText() {
